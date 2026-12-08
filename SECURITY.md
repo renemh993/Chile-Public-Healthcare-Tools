@@ -1,0 +1,2 @@
+# Security and privacy
+Never submit patient records, national identifiers, clinical exports, production logs, credentials, encryption keys or internal deployment packages to this public repository. Review source, configuration, fixtures and commit history before publishing. Report vulnerabilities privately to the maintainer without including sensitive information. Do not use the published utilities as a validated clinical or production system.
