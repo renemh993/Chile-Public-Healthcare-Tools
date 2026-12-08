@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Healthcare-specific exclusions (defense in depth, not a substitute for review)
+.env*
+!.env.example
+*.sqlite*
+*.db
+*.db-*
+*.key
+*.pem
+*.pfx
+*.p12
+*.rdlab
+*.log
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pdf
+*.docx
+*.zip
+*.7z
+*.apk
+*.exe
+Datos/
+private/
+Cache/
+Documentos/
+Respaldos/
+Navegador/
+patient_data/
+credentials/
+secrets/
+backups/
